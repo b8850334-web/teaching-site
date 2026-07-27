@@ -1,0 +1,6 @@
+{
+  "name": "Ilm Ki Dunya",
+  "description": "World of Knowledge - A complete single-page e-learning platform with course management, role-based dashboards, and admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
